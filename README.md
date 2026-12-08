@@ -1,77 +1,145 @@
-# 🩺 MediScan AI — Symptom-Based Disease Prediction System
+# 🩺 MediScan AI – Symptom-Based Disease Prediction
 
-## 📌 Overview
+An AI-powered health assistance application that predicts possible diseases based on user-selected symptoms, provides health-related information, and offers an interactive AI chatbot.
 
-MediScan AI is an intelligent healthcare web application that analyzes user-input symptoms and predicts possible diseases using machine learning.
+## 📌 Project Overview
 
-It also includes an AI-powered chatbot that helps users understand their condition and provides general health guidance.
+MediScan AI is a Machine Learning-based application designed to help users understand possible health conditions based on their reported symptoms.
 
----
+The application analyzes selected symptoms and generates the top three possible disease predictions along with their probabilities. It also provides disease descriptions, precautions, severity assessments, and an AI-powered chatbot using Google's Gemini API.
 
-## 🚀 Features
+The project combines Machine Learning and Generative AI in an interactive Streamlit web application.
 
-* 🔍 Symptom-based disease prediction
-* 📊 Top 3 possible diseases with probability
-* 📖 Detailed disease description
-* 💊 Recommended precautions
-* ⚠ Severity score with risk level (Low / Moderate / High)
-* 🤖 AI Health Chatbot for follow-up questions
-* 🎨 Modern dark-themed interactive UI (Streamlit)
+## ✨ Key Features
 
----
+- **Symptom-Based Disease Prediction:** Predicts possible diseases based on user-selected symptoms.
+- **Top 3 Predictions:** Displays the three most likely disease predictions with probabilities.
+- **Disease Information:** Provides descriptions and precautions related to predicted diseases.
+- **Severity Assessment:** Calculates a symptom severity score and categorizes it into Low, Moderate, or High levels.
+- **AI Health Chatbot:** Provides an interactive chatbot powered by Google Gemini API.
+- **Interactive Interface:** User-friendly dark-themed interface built using Streamlit.
 
-## 🧠 Technologies Used
+## 🛠️ Technologies Used
 
-* Python
-* Streamlit
-* Machine Learning (Pickle Model)
-* NumPy
-* Google Gemini API (Generative AI Chatbot)
+| Technology | Purpose |
+|---|---|
+| Python | Core programming language |
+| Streamlit | Web application interface |
+| NumPy | Numerical operations |
+| Pickle | Model and data serialization |
+| Scikit-learn | Machine Learning model support |
+| Google Gemini API | AI chatbot integration |
 
----
+## ⚙️ How It Works
 
-## ⚙ How It Works
+1. The user selects symptoms from the application.
+2. The selected symptoms are processed into the required model input.
+3. The trained Machine Learning model predicts possible diseases.
+4. The application displays the top three predictions with probabilities.
+5. Disease descriptions and precautions are presented.
+6. A severity score is calculated based on the selected symptoms.
+7. Users can interact with the Gemini-powered chatbot for additional health-related information.
 
-1. User selects symptoms from the list
-2. System converts symptoms into a vector
-3. Machine learning model predicts disease
-4. Displays:
+## 🧠 Machine Learning
 
-   * Most likely disease
-   * Top 3 predictions
-   * Description & precautions
-5. Severity score is calculated based on symptom importance
-6. AI chatbot provides additional assistance
+The application uses a previously trained Machine Learning model to generate disease predictions.
 
----
+The saved model and supporting data files are loaded using Python's Pickle module.
 
-## 📂 Project Files
+Supporting files include:
 
-* `app.py` → Main application
-* `model.pkl` → Trained ML model
-* `symptoms.pkl` → Symptom list
-* `description.pkl` → Disease descriptions
-* `precautions.pkl` → Safety precautions
-* `severity.pkl` → Symptom severity data
+- `model.pkl`
+- `symptoms.pkl`
+- `description.pkl`
+- `precautions.pkl`
+- `severity.pkl`
 
----
+## 📁 Project Structure
 
-## ▶️ How to Run
-
-```bash
-pip install streamlit numpy google-generativeai
-streamlit run app.py
+```text
+MediScan-AI/
+│
+├── app.py
+├── train_model.py
+├── model.pkl
+├── symptoms.pkl
+├── description.pkl
+├── precautions.pkl
+├── severity.pkl
+│
+├── requirements.txt
+├── README.md
+└── .gitignore
 ```
 
----
+*The structure above represents the main project files. Keep your actual dataset and other folders in their existing locations.*
 
-## ⚠ Disclaimer
+## 🚀 Installation and Setup
 
-This application is for informational purposes only and is not a substitute for professional medical advice. Always consult a qualified healthcare professional.
+### 1. Clone the Repository
 
----
+```bash
+git clone https://github.com/rudrajpatel1802/Symptoms-based-Disease-prediction.git
+```
+
+### 2. Navigate to the Project Folder
+
+```bash
+cd Symptoms-based-Disease-prediction
+```
+
+### 3. Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 4. Configure Gemini API
+
+The chatbot requires a valid Google Gemini API key.
+
+Configure your own API key locally before running the application. Never publish your private API key in a public repository.
+
+### 5. Run the Application
+
+```bash
+python -m streamlit run app.py
+```
+
+The application will open in your default web browser.
+
+## 📊 Application Output
+
+The application provides:
+
+- Predicted disease names.
+- Top three prediction probabilities.
+- Disease descriptions.
+- Recommended precautions.
+- Symptom severity assessment.
+- AI chatbot interaction.
+
+## 🔮 Future Improvements
+
+- Improve prediction performance using additional Machine Learning approaches.
+- Expand the symptom and disease dataset.
+- Improve the user interface and visualization.
+- Add more comprehensive health information.
+- Explore multilingual support.
+- Improve chatbot response quality and context handling.
+
+## ⚠️ Disclaimer
+
+MediScan AI is an educational project developed for learning and demonstration purposes.
+
+Its predictions are not medical diagnoses and should not replace professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional regarding health concerns.
 
 ## 👨‍💻 Author
 
-Rudra Patel
-AIML Engineering Student
+**Rudra Patel**
+
+- GitHub: [@rudrajpatel1802](https://github.com/rudrajpatel1802)
+
+---
+
+⭐ If you find this project interesting, consider giving the repository a star!
